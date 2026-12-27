@@ -1,0 +1,24 @@
+{
+  "name": "pos-shop",
+  "version": "1.0.0",
+  "description": "Offline POS",
+  "author": "POS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "42.8.0",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.example.posshop",
+    "productName": "POS Shop",
+    "files": [
+      "index.html",
+      "main.js",
+      "preload.js"
+    ]
+  }
+}
